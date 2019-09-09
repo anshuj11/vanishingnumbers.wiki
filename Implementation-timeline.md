@@ -4,7 +4,7 @@
 
 * Day 2 - The number squares should vanish if the user clicks on the correct sequence. If the user manages to clear the first row, the game should stop and print a Congratulatory message to the winner. 
 
-* Day 3 - The math euqations should increase in complexity as the game progresses. The user can unselect previously selected squares by clicking back on them.
+* Day 3 - The math equations should increase in complexity as the game progresses. The user can unselect previously selected squares by clicking back on them.
 
 
 ### Bonus
