@@ -1,0 +1,1 @@
+![Wireframe for vanishing numbers](https://github.com/anshuj11/vanishingnumbers/blob/master/Untitled%20presentation.jpg)
